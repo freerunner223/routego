@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RouteGO · Gizlilik Politikası</title>
+<link rel="icon" href="simge.png">
+<style>
+:root{--accent:#FF6B2C;--text:#1f1f1f;--muted:#5a5a5a;--bg:#ffffff;--line:#e6e6e6}
+@media (prefers-color-scheme:dark){:root{--text:#ececec;--muted:#b4b4b4;--bg:#161616;--line:#333}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+header img{width:48px;height:48px;border-radius:12px}
+h1{font-size:26px;margin:0}
+h2{font-size:19px;margin:28px 0 8px;color:var(--accent)}
+.meta{color:var(--muted);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 6px;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+.wrap{overflow-x:auto}
+a{color:var(--accent)}
+.lang{float:right;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<a class="lang" href="privacy.html">English</a>
+<header><img src="simge.png" alt=""><h1>RouteGO · Gizlilik Politikası</h1></header>
+<p class="meta">Son güncelleme: 1 Aralık 2026 · İletişim: <a href="mailto:okannyldz@gmail.com">okannyldz@gmail.com</a></p>
+
+<p>RouteGO, kuryelerin teslimat listelerini sıraya dizmesi ve adreslere gitmesi için yapılmış bir uygulamadır.
+Hesap açmanız gerekmez. Reklam, kullanım istatistiği ya da takip aracı yoktur.</p>
+
+<h2>Telefonda kalan bilgiler</h2>
+<p>Yüklediğiniz ya da eklediğiniz teslimat listesi (alıcı adı, telefonu, adresi, notları), teslim durumları ve
+teslim geçmişi yalnızca telefonunuzda saklanır. Bu bilgiler bize gönderilmez; bizim bir sunucumuz ya da veri
+tabanımız yoktur. Uygulamayı silince bu bilgiler de silinir.</p>
+
+<h2>İnternete gönderilen bilgiler</h2>
+<p>Uygulama bazı işler için ücretsiz harita ve adres servislerine bilgi gönderir. Gönderilen bilgi işin
+gerektirdiği kadardır; alıcı adı ve telefonu bu servislere gönderilmez.</p>
+<div class="wrap"><table>
+<tr><th>Ne için</th><th>Ne gönderilir</th><th>Kime</th></tr>
+<tr><td>Durakları en kısa sıraya dizmek</td><td>Durakların ve (isterseniz) bulunduğunuz yerin koordinatları</td><td>OSRM rota servisi</td></tr>
+<tr><td>Uygulama içi navigasyon</td><td>Bulunduğunuz yer ve gidilecek durağın koordinatı</td><td>Valhalla (OpenStreetMap), yedek olarak OSRM</td></tr>
+<tr><td>Koordinatın adresini bulmak, yazılan adresi haritada bulmak</td><td>Koordinat ya da yazılan adres</td><td>Telefonunuzun adres bulma hizmeti (çoğu telefonda Google), OpenStreetMap Nominatim</td></tr>
+<tr><td>Harita görüntüsü</td><td>Görüntülenen harita bölgesi</td><td>OpenFreeMap</td></tr>
+<tr><td>Kocaeli Bld. Haritası eklentisi (yalnızca açıksa)</td><td>Durakların koordinatları</td><td>Kocaeli Büyükşehir Belediyesi adres rehberi</td></tr>
+<tr><td>Servis adreslerini güncel tutmak</td><td>Kişisel bilgi gönderilmez, yalnızca bir ayar dosyası indirilir</td><td>GitHub</td></tr>
+</table></div>
+<p>Bu servisler bilgiyi kendi gizlilik kurallarına göre işler.</p>
+
+<h2>Kamera ve mikrofon</h2>
+<p><b>Kamera:</b> Yalnızca "Hızlı ekle &gt; Kamera" açıkken kargo etiketindeki yazıyı okumak için kullanılır. Yazı
+telefonun içinde okunur; fotoğraf kaydedilmez ve hiçbir yere gönderilmez.</p>
+<p><b>Mikrofon:</b> Yalnızca adresleri sesle eklerken, siz mikrofona dokunduğunuzda kullanılır. Ses, telefonunuzun
+konuşma tanıma hizmetiyle (çoğu telefonda Google) yazıya çevrilir; uygulama sesi kaydetmez.</p>
+
+<h2>Konum</h2>
+<p>Konumunuz rotayı bulunduğunuz yerden başlatmak, haritada sizi göstermek ve navigasyon için kullanılır.
+Uygulama kapalıyken konumunuz alınmaz.</p>
+
+<h2>Telefonlar arası eşitleme</h2>
+<p>Eşitlemeyi açarsanız aynı ekip adı ve şifreyi giren telefonlar teslimat listesini Bluetooth / Wi-Fi ile,
+internet kullanmadan birbirine gönderir. Gönderilen bilgi şifrenizle şifrelenir (AES-256); şifreyi bilmeyen
+telefon okuyamaz.</p>
+
+<h2>Verilerinizi silmek</h2>
+<p>Bütün veriler telefonunuzda olduğu için uygulamadaki "Rotayı sil" ya da uygulamayı kaldırmak yeterlidir.
+Bizde sizinle ilgili silinecek bir kayıt yoktur.</p>
+
+<h2>Çocuklar</h2>
+<p>Uygulama çocuklara yönelik değildir.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse güncel hali bu sayfada yayınlanır. Sorularınız için:
+<a href="mailto:okannyldz@gmail.com">okannyldz@gmail.com</a></p>
+</main>
+</body>
+</html>
